@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="folder_front" x1="3" y1="10" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <path fill="#b45309" d="M3 8.2A2.7 2.7 0 0 1 5.7 5.5h6.1a2.5 2.5 0 0 1 1.9.88L15.4 8.5h10.9A2.7 2.7 0 0 1 29 11.2v12.6a2.7 2.7 0 0 1-2.7 2.7H5.7A2.7 2.7 0 0 1 3 23.8Z"/>
+  <rect x="3" y="10.2" width="26" height="16.3" rx="2.7" fill="url(#folder_front)"/>
+  <path fill="#fef3c7" opacity=".35" d="M5.7 10.2h20.6A2.7 2.7 0 0 1 29 12.9v.5H3v-.5a2.7 2.7 0 0 1 2.7-2.7"/>
+</svg>
